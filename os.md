@@ -2,6 +2,11 @@
 **Table name:** os<br>
 **Related to:**<br>
 
+Note
+----
+
+```os.clock()```, ```os.execute()```, ```os.getenv()```, ```os.setenv()``` and ```os.setlocale()``` are not present, because they can't be used on a N3DS.
+
 Main functions
 --------------
 
