@@ -60,7 +60,7 @@ IR (Infrared communication)
 
 ```io.ir.begin(number:bitrate)```: start the IR communication at ```bitrate``` bauds.
 
-```io.ir.send(string:data [,boolean:wait])```: send ```data``` over the IR communication. it ```wait``` is true, wait until the data is sent.
+```io.ir.send(string:data [,boolean:wait])```: send ```data``` over the IR communication. If ```wait``` is true, wait until the data is sent.
 
 ```string:data = io.ir.receive([boolean:wait])```: return the content of the IR buffer. If ```wait``` is true, wait until some data is received.
 
