@@ -5,11 +5,14 @@
 HID
 ---
 
-```table:controls, = io.hid.read()```: return a table containing HID states. The table is organized as following:
+```table:controls, = io.hid.read()```: return a table containing HID states.
+
+The table is organized as following:
 * ```down```: down keys table.
 * ```held```: held keys table.
 * ```up```: up keys table
-And the keys are:
+
+And the keys are: (all booleans)
 * ```a```
 * ```b```
 * ```x```
@@ -33,3 +36,21 @@ And the keys are:
 * ```padRight```
 * ```padUp```
 * ```padDown```
+
+_Exemple_:
+```
+local keys = io.hid.read()
+if keys.down.a then
+  printf("You pressed A")
+end
+```
+
+```number:x, number:y = io.hid.circle()```: return the position of the C-Pad.
+
+```number:x, number:y = io.hid.touch()```: return the position of the stylus on the touchscreen.
+
+```number:x, number:y, number:z = io.hid.accel()```: return the vector of the accelerometer.
+
+```number:x, number:y, number:z = io.hid.gyro()```: return the rate of the gyroscope.
+
+```number:volume = io.hid.volume()```: return the sound volume.
