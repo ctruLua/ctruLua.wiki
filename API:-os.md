@@ -10,7 +10,7 @@ Note
 Main functions
 --------------
 
-```os.exit([code [, close]])```: Terminate the program and return to the home menu. ```code``` and ```close``` are dummy arguments.
+```os.exit([boolean:code [, boolean:close]])```: Terminate the program and return to the home menu. ```code``` and ```close``` are dummy arguments.
 
 User functions
 --------------
