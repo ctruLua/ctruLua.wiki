@@ -54,3 +54,18 @@ end
 ```number:x, number:y, number:z = io.hid.gyro()```: return the rate of the gyroscope.
 
 ```number:volume = io.hid.volume()```: return the sound volume.
+
+IR (Infrared communication)
+---------------------------
+
+```io.ir.begin(number:bitrate)```: start the IR communication at ```bitrate``` bauds.
+
+```io.ir.send(string:data [,boolean:wait])```: send ```data``` over the IR communication. it ```wait``` is true, wait until the data is sent.
+
+```string:data = io.ir.receive([boolean:wait])```: return the content of the IR buffer. If ```wait``` is true, wait until some data is received.
+
+```io.ir.setBitRate(number:bitrate)```: set the bitrate of the IR communication.
+
+```number:bitrate = io.ir.getBitRate()```: return the actual bitrate of the IR communication.
+
+```io.ir.shutdown()```: turn off the IR module.
