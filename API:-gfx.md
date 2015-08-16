@@ -17,8 +17,8 @@ Constant values
 Framebuffer selectors;
 * `GFX_TOP`: `0`, used to select the top screen framebuffer.
 * `GFX_BOTTOM`: `1`, used to select the bottom screen framebuffer.
-* `GFX_LEFT`: `2`, used to select the left eye framebuffer.
-* `GFX_RIGHT`: `3`, used to select the right eye framebuffer.
+* `GFX_LEFT`: `0`, used to select the left eye framebuffer. (technically the same as the `GFX_TOP` framebuffer)
+* `GFX_RIGHT`: `2`, used to select the right eye framebuffer.
 
 Framebuffer formats:
 * `GSP_RGBA8`: `0`, 4 bytes/pixel (8bit Red, 8bit Green, 8bit Blue, 8bit Alpha)
@@ -30,9 +30,17 @@ Framebuffer formats:
 GPU/LCD managing
 ----------------
 
-`gfx.setScreenFormat(number:screen, number:format)`: set the format of the `screen`'s framebuffer.
+`number:format = gfx.getScreenFormat(number:screen)`: Get the format of the `screen`'s framebuffer.
 
-`number:format = gfx.getScreenFormat(number:screen)`: get the format of the `screen`'s framebuffer.
+`gfx.setScreenFormat(number:screen, number:format)`: Set the format of the `screen`'s framebuffer.
+
+`gfx.set3d(boolean:enable)`: Enable or disable the stereoscopic 3D on the top screen.
+
+`gfx.flushBuffers()`: Flush the graphics buffers.
+
+`gfx.swapBuffers()`: Swap the graphics buffers.
+
+`gfx.render()`: Display any drawn pixel.
 
 2D basic shapes
 ---------------
