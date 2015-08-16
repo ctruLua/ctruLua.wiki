@@ -4,7 +4,7 @@ Naming conventions for libraries:
 * `system` table **must not** exist. Use `os` instead.
 
 **DONE:**
-* nothing
+* Building something containing the Lua library.
 
 **DOCUMENTED:**
 * io.hid
