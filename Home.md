@@ -6,6 +6,14 @@ Naming conventions for libraries:
 **DONE:**
 * nothing
 
+**DOCUMENTED:**
+* io.hid
+* io.ir
+* io.mic
+* io.httpc
+* os.news
+* thread
+
 **WIP:**
 * nothing
 
