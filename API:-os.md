@@ -12,6 +12,10 @@ Main functions
 
 ```os.exit([boolean:code [, boolean:close]])```: Terminate the program and return to the home menu. ```code``` and ```close``` are dummy arguments.
 
+```number:version = os.getFirmVersion()```: Return the version of the firmware.
+
+```number:version = os.getKernelVersion()```: Return the version of the kernel.
+
 News
 ----
 
