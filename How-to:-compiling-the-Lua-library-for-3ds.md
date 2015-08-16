@@ -6,6 +6,11 @@ Warning
 What I did worked, but it's not the cleanest way to do. Or maybe it is, but it should not be.
 I used Lua 5.3.1, and compiled with devkitARM r44. Maybe some things can change.
 
+Info
+----
+
+You can delete/modify everything you want in the Lua source code. When the compilation is done, you can test your changes by launching the `lua` executable in the `src` directory.
+
 Steps
 -----
 
