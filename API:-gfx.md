@@ -21,10 +21,16 @@ Framebuffer selectors;
 
 Framebuffer formats:
 * `gfx.GSP_RGBA8`: `0`, 4 bytes/pixel (8bit Red, 8bit Green, 8bit Blue, 8bit Alpha)
-* `gfx.GSP_BGR8`: `1`, 3 bytes/pixel (8bit Blue, 8Bit Green, 8Bit Red)
+* `gfx.GSP_BGR8`: `1`, 3 bytes/pixel (8bit Blue, 8Bit Green, 8Bit Red), _this is the default format_.
 * `gfx.GSP_RGB565`: `2`, 2 bytes/pixel (5bit Red, 6bit Green, 5Bit Blue)
 * `gfx.GSP_RGB5_A1`: `3`, 2 bytes/pixel (5bit Red, 5bit Green, 5bit Blue, 1bit Alpha)
 * `gfx.GSP_RGBA4`: `4`, 2 bytes/pixel (4bit Red, 4bit Green, 4bit Blue, 4bit Alpha)
+
+Values for relative positions:
+* `gfx.TOP_HEIGHT`: `240`
+* `gfx.TOP_WIDTH`: `400`
+* `gfx.BOTTOM_HEIGHT`: `240`
+* `gfx.BOTTOM_WIDTH`: `320`
 
 GPU/LCD managing
 ----------------
