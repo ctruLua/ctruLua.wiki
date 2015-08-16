@@ -1,5 +1,7 @@
 # Compiling the Lua library for 3ds
 
+# This is bullshit. Do not even try.
+
 Warning
 -------
 
