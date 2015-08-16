@@ -58,7 +58,7 @@ end
 IR (Infrared communication)
 ---------------------------
 
-```boolean:result [, number:errcode] = io.ir.begin(number:bitrate)```: start the IR communication at ```bitrate``` bauds. If ```result``` is ```true```, the communication began, and ```errcode``` is ```nil```. If ```result``` is ```false```, the communication failed to begin, and ```errcode``` contains the error code.
+```boolean:result [, number:errcode] = io.ir.init(number:bitrate)```: start the IR communication at ```bitrate``` bauds. If ```result``` is ```true```, the communication began, and ```errcode``` is ```nil```. If ```result``` is ```false```, the communication failed to begin, and ```errcode``` contains the error code.
 
 ```io.ir.send(string:data [,boolean:wait])```: send ```data``` over the IR communication. If ```wait``` is true, wait until the data is sent.
 
