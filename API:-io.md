@@ -5,7 +5,7 @@
 HID
 ---
 
-```table:controls, = io.hid.read()```: return a table containing HID states.
+```table:controls = io.hid.read()```: return a table containing HID states.
 
 The table is organized as following:
 * ```down```: down keys table.
@@ -58,14 +58,28 @@ end
 IR (Infrared communication)
 ---------------------------
 
-```io.ir.begin(number:bitrate)```: start the IR communication at ```bitrate``` bauds.
+```boolean:result [, number:errcode] = io.ir.begin(number:bitrate)```: start the IR communication at ```bitrate``` bauds. If ```result``` is ```true```, the communication began, and ```errcode``` is ```nil```. If ```result``` is ```false```, the communication failed to begin, and ```errcode``` contains the error code.
 
 ```io.ir.send(string:data [,boolean:wait])```: send ```data``` over the IR communication. If ```wait``` is true, wait until the data is sent.
 
-```string:data = io.ir.receive([boolean:wait])```: return the content of the IR buffer. If ```wait``` is true, wait until some data is received.
+```string:data = io.ir.receive([boolean:wait])```: return the content of the IR buffer. If ```wait``` is 
+true, wait until some data is received.
 
 ```io.ir.setBitRate(number:bitrate)```: set the bitrate of the IR communication.
 
 ```number:bitrate = io.ir.getBitRate()```: return the actual bitrate of the IR communication.
 
 ```io.ir.shutdown()```: turn off the IR module.
+
+Microphone
+----------
+
+```boolean:result [, number:errcode] = io.mic.init(boolean:recording [, number:memsize])```: Initialize the microphone. ```recording``` defines the mode of the microphone: if ```true```, you will be able to record sound data; if ```false```, you will be able to check direct data. ```memsize``` defines the size of the buffer (in bytes). If ```result``` is ```false```, the microphone failed to initialize, and ```errcode``` contains the error code.
+
+```string:data = io.mic.read([number:size])```: read data from the microphone buffer. ```size``` is ```1``` by default.
+
+```boolean:recording = io.mic.isRecording()```: return ```true``` if the microphone is recording, ```false``` otherwise.
+
+```io.mic.setRecording(boolean:recording)```: enable or disable the microphone recording.
+
+```io.mic.shutdown()```: disable the microphone.
