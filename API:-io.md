@@ -1,6 +1,6 @@
 # IO API
 **Table name:** io<br>
-**Related ro:**<br>
+**Related to:**<br>
 
 HID
 ---
@@ -83,3 +83,24 @@ Microphone
 ```io.mic.setRecording(boolean:recording)```: enable or disable the microphone recording.
 
 ```io.mic.shutdown()```: disable the microphone.
+
+HTTPC
+-----
+
+```io.httpc.init()```: Initialize the HTTPC module.
+
+```context:context = io.httpc.context()```: Create a HTTP context object.
+
+```number:errcode = context:open(string:url [, number:defaultproxy])```: Open an URL in ```context```.
+
+```number:errcode = context:beginRequest()```: Begin a request to download the content at the URL.
+
+```number:status = context:getStatusCode()```: Return the status code of the response.
+
+```number:size = context:getDownloadSize()```: Return the size of data to download (in bytes).
+
+```string:data = context:downloadData()```: Download and return some data.
+
+```context:close()```: Close the context.
+
+```io.httpc.shutdown()```: Disable the HTTPC module.
