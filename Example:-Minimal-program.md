@@ -1,4 +1,4 @@
-```
+``` lua
 local gfx = require("gfx")
 
 local keys = io.hid.read()
