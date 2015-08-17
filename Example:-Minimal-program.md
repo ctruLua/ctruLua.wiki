@@ -1,12 +1,14 @@
 ``` lua
-local gfx = require("gfx")
+local ctr = require("ctr")
 
-local keys = io.hid.read()
+local keys = ctr.hid.read()
 while os.run() and not keys.held.start do
-  keys = io.hid.read()
-  gfx.render()
+  keys = ctr.hid.read()
+  -- Add some code here.
+  ctr.gfx.render()
 end
 os.exit()
 ```
+This small program does visually nothing. It keeps on looping, refreshing controls status, checking for the start button to be pressed, it then exits.
 
-This program does nothing, it just loops on rendering and reading keys. If `start` is pressed, the program terminates itself.
+It's a sane base when working with ctruLua.
