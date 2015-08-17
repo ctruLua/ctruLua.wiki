@@ -39,7 +39,7 @@ GPU/LCD managing
 
 `gfx.setScreenFormat(number:screen, number:format)`: Set the format of the `screen`'s framebuffer.
 
-`number:screen, number:eye = gfx.getScreen()`: Get the current screen and eye, where all the where all the following draw operations will be performed.
+`number:screen, number:eye = gfx.getScreen()`: Get the current screen and eye, where all the following draw operations will be performed.
 
 `gfx.setScreen(number:screen [, number:eye])`: Set the current screen. `eye` is the left one by default.
 
