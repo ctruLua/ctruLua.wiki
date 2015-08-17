@@ -1,5 +1,4 @@
 ```
-local hid = require("hid")
 local gfx = require("gfx")
 
 local keys = io.hid.read()
