@@ -1,4 +1,7 @@
 ```
+local hid = require("hid")
+local gfx = require("gfx")
+
 local keys = io.hid.read()
 while os.run() and not keys.held.start do
   keys = io.hid.read()
