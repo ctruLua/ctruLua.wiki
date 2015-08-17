@@ -1,6 +1,6 @@
 # GFX API
 
-**Table name:** gfx<br>
+**Library name:** gfx<br>
 **Related to:** 2D and 3D graphics
 
 Note
@@ -39,7 +39,11 @@ GPU/LCD managing
 
 `gfx.setScreenFormat(number:screen, number:format)`: Set the format of the `screen`'s framebuffer.
 
-`gfx.set3d(boolean:enable)`: Enable or disable the stereoscopic 3D on the top screen.
+`number:screen gfx.getScreen()`: Get the current screen, where all the where all the following draw operations will be performed.
+
+`gfx.setScreen(number:screen)`: Set the current screen.
+
+`gfx.set3D(boolean:enable)`: Enable or disable the stereoscopic 3D on the top screen.
 
 `gfx.flushBuffers()`: Flush the graphics buffers.
 
@@ -76,10 +80,10 @@ Colors managing
 2D basic shapes
 ---------------
 
-`gfx.point(number:x, number:y [, number:color])`: Draw a point, a single pixel, on the screen `screen`, at `x,y`, with the color `color`, or white.
+`gfx.point(number:x, number:y [, number:color])`: Draw a point, a single pixel, on the current screen, at `x,y`, with the color `color`, or the default color if not specified.
 
-`gfx.line(number:x1, number:y1, number:x2, number:y2 [, number:color])`: Draw a line between `x1,y1` and `x2,y2`, with the color `color`, or white.
+`gfx.line(number:x1, number:y1, number:x2, number:y2 [, number:color])`: Draw a line between `x1,y1` and `x2,y2`, with the color `color`, or the default color if not specified.
 
-`gfx.rectangle(number:x1, number:y1, number:width, number:height [, number:color])`: Draw a rectangle starting at `x1,y1` of size `width,height`, with the color `color`, or white.
+`gfx.rectangle(number:x1, number:y1, number:width, number:height [, number:color])`: Draw a rectangle starting at `x1,y1` of size `width,height`, with the color `color`, or the default color if not specified.
 
 `gfx.text(number:x, number:y, string:text [, number:color] [, userdata:font])`: Draw the text `text` at `x,y`. If `color` or `font` are not precised, they are default values.
