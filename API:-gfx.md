@@ -16,8 +16,8 @@ Constant values
 Framebuffer selectors;
 * `gfx.GFX_TOP`: `0`, used to select the top screen framebuffer.
 * `gfx.GFX_BOTTOM`: `1`, used to select the bottom screen framebuffer.
-* `gfx.GFX_LEFT`: `0`, used to select the left eye framebuffer. (technically the same as the `gfx.GFX_TOP` framebuffer)
-* `gfx.GFX_RIGHT`: `2`, used to select the right eye framebuffer.
+* `gfx.GFX_LEFT`: `0`, used to select the left framebuffer. (technically the same as the `gfx.GFX_TOP` framebuffer)
+* `gfx.GFX_RIGHT`: `1`, used to select the right framebuffer.
 
 Framebuffer formats:
 * `gfx.GSP_RGBA8`: `0`, 4 bytes/pixel (8bit Red, 8bit Green, 8bit Blue, 8bit Alpha)
@@ -47,11 +47,39 @@ GPU/LCD managing
 
 `gfx.render()`: Display any drawn pixel.
 
+Fonts managing
+--------------
+
+`userdata:font = gfx.font.getDefault()`: Return the default font used for drawing text.
+
+`gfx.font.setDefault(userdata:font)`: Set the default font.
+
+`userdata:font = gfx.font.load(string:path)`: Load the font at `path` and return it.
+
+`font:unload()`: Unload a specified font.
+
+Colors managing
+---------------
+
+`number:color = gfx.color.getDefault()`: Return the default color used for drawing.
+
+`gfx.color.setDefault(number:color)`: Set the default color.
+
+`number:color = gfx.color.getBackground()`: Return the background color.
+
+`gfx.color.setBackground(number:color)`: Set the background color.
+
+`number:color = gfx.color.RGBA8(number:r, number:g, number:b, number:a)`: return a color in RGBA8
+
+//TODO: all colors formats//
+
 2D basic shapes
 ---------------
 
-`gfx.drawPoint(number:screen, number:x, number:y [, number:color])`: Draw a point, a single pixel, on the screen `screen`, at `x,y`, with the color `color`, or white.
+`gfx.point(number:x, number:y [, number:color])`: Draw a point, a single pixel, on the screen `screen`, at `x,y`, with the color `color`, or white.
 
-`gfx.drawLine(number:screen, number:x1, number:y1, number:x2, number:y2 [, number:color])`: draw a line between `x1,y1` and `x2,y2`, with the color `color`, or white.
+`gfx.line(number:x1, number:y1, number:x2, number:y2 [, number:color])`: Draw a line between `x1,y1` and `x2,y2`, with the color `color`, or white.
 
-`gfx.drawRectangle(number:screen, number:x1, number:y1, number:x2, number:y1 [, number:color])`: draw a rectangle with `x1,y1` and `x2,y2` as opposed angles, with the color `color`, or white.
+`gfx.rectangle(number:x1, number:y1, number:width, number:height [, number:color])`: Draw a rectangle starting at `x1,y1` of size `width,height`, with the color `color`, or white.
+
+`gfx.text(number:x, number:y, string:text [, number:color] [, userdata:font])`: Draw the text `text` at `x,y`. If `color` or `font` are not precised, they are default values.
