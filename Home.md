@@ -6,6 +6,10 @@ Naming conventions for libraries:
 **DONE:**
 * Building something containing the Lua library.
 
+**WIP:**
+* ctr.news
+* gfx
+
 **DOCUMENTED:**
 * ctr.hid
 * ctr.ir
@@ -14,8 +18,5 @@ Naming conventions for libraries:
 * ctr.news
 * thread
 
-**WIP:**
-* nothing
-
 **TODO:**
-* everything
+* a lot of things
