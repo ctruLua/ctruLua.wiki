@@ -7,11 +7,11 @@ Naming conventions for libraries:
 * Building something containing the Lua library.
 
 **DOCUMENTED:**
-* io.hid
-* io.ir
-* io.mic
-* io.httpc
-* os.news
+* ctr.hid
+* ctr.ir
+* ctr.mic
+* ctr.httpc
+* ctr.news
 * thread
 
 **WIP:**
