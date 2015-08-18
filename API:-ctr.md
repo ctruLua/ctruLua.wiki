@@ -19,7 +19,7 @@ PTM services
 
 `number:level = ctr.ptm.getBatteryLevel()`: Return the battery level.
 
-`number:level = ctr.ptm.getBatteryChargeStatus()`: Return the charging status of the battery.
+`number:level = ctr.ptm.getBatteryChargeState()`: Return the charging status of the battery.
 
 `number:steps = ctr.ptm.getPedometerState()`: Return the step count of the day.
 
