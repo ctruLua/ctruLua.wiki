@@ -7,7 +7,7 @@ Note
 ----
 
 Drawing functions are not implemented by the ctrulib.<br>
-Basic 2D drawing is done with framebuffers.<br>
+Basic 2D drawing uses [SF2Dlib](https://github.com/xerpi/sf2dlib).<br>
 3D drawing is done with the GPU.<br>
 
 Constant values
