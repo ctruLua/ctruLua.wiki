@@ -10,7 +10,7 @@ Main functions
 
 GFX
 ---
-See [here](../API:-ctr.gfx).
+See [here](./API:-ctr.gfx).
 
 PTM services
 ------------
