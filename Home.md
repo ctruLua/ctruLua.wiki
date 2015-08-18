@@ -4,11 +4,11 @@ Naming conventions for libraries:
 * `system` table **must not** exist. Use `os` instead.
 
 **DONE:**
-* Building something containing the Lua library.
+* ctr.hid
+* gfx
 
 **WIP:**
 * ctr.news
-* gfx
 
 **DOCUMENTED:**
 * ctr.hid
