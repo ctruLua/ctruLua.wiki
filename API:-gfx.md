@@ -84,6 +84,6 @@ Colors managing
 
 `gfx.line(number:x1, number:y1, number:x2, number:y2 [, number:color])`: Draw a line between `x1,y1` and `x2,y2`, with the color `color`, or the default color if not specified.
 
-`gfx.rectangle(number:x1, number:y1, number:width, number:height [, number:color])`: Draw a rectangle starting at `x1,y1` of size `width,height`, with the color `color`, or the default color if not specified.
+`gfx.rectangle(number:x1, number:y1, number:width, number:height [, angle [, number:color]])`: Draw a rectangle starting at `x1,y1` of size `width,height`, rotated by `angle` radians (or 0 if not specified), with the color `color`, or the default color if not specified.
 
 `gfx.text(number:x, number:y, string:text [, number:color] [, userdata:font])`: Draw the text `text` at `x,y`. If `color` or `font` are not precised, they are default values.
