@@ -8,6 +8,10 @@ Main functions
 
 `number:version = ctr.getKernelVersion()`: Return the version of the kernel.
 
+GFX
+---
+See [here](../API:-ctr.gfx).
+
 PTM services
 ------------
 
