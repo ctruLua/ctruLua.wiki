@@ -5,10 +5,10 @@ Naming conventions for libraries:
 
 **DONE:**
 * ctr.hid
-* gfx
 
 **WIP:**
 * ctr.news
+* gfx
 
 **DOCUMENTED:**
 * ctr.hid
