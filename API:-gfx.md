@@ -88,4 +88,6 @@ Colors managing
 
 `gfx.rectangle(number:x1, number:y1, number:width, number:height [, angle [, number:color]])`: Draw a rectangle starting at `x1,y1` of size `width,height`, rotated by `angle` radians (or 0 if not specified), with the color `color`, or the default color if not specified.
 
+`gfx.circle(number:x, number:y, number:radius [, number:color])`: Draw a circle centered at `x,y` of radius `radius`, with the color `color`, or the default color if not specified.
+
 `gfx.text(number:x, number:y, string:text [, number:color] [, userdata:font])`: Draw the text `text` at `x,y`. If `color` or `font` are not precised, they are default values.
