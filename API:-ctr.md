@@ -8,6 +8,23 @@ Main functions
 
 `number:version = ctr.getKernelVersion()`: Return the version of the kernel.
 
+PTM services
+------------
+
+`ctr.ptm.init()`: Initialize the PTM services.
+
+`ctr.ptm.shutdown()`: Disable the PTM services.
+
+`number:? = ctr.ptm.getShellState()`: I don't know. Really.
+
+`number:level = ctr.ptm.getBatteryLevel()`: Return the battery level.
+
+`number:level = ctr.ptm.getBatteryChargeStatus()`: Return the charging status of the battery.
+
+`number:steps = ctr.ptm.getPedometerState()`: Return the step count of the day.
+
+`number:steps = ctr.ptm.getTotalStepCount()`: Return the total step count.
+
 News
 ----
 
