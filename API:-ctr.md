@@ -69,10 +69,14 @@ And the keys are: (all booleans)
 * `stickRight`
 * `stickUp`
 * `stickDown`
-* `padLeft`
-* `padRight`
-* `padUp`
-* `padDown`
+* `cLeft`
+* `cRight`
+* `cUp`
+* `cDown`
+* `dLeft`
+* `dRight`
+* `dUp`
+* `dDown`
 
 _Exemple_:
 ``` lua
