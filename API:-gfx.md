@@ -39,9 +39,11 @@ GPU/LCD managing
 
 `gfx.setScreenFormat(number:screen, number:format)`: Set the format of the `screen`'s framebuffer.
 
-`number:screen, number:eye = gfx.getScreen()`: Get the current screen and eye, where all the following draw operations will be performed.
+`number:screen, number:eye = gfx.getScreen()`: Get the current screen and eye, where all the draw operations are currently performed.
 
-`gfx.setScreen(number:screen [, number:eye])`: Set the current screen. `eye` is the left one by default.
+`gfx.startFrame(number:screen [, number:eye])`: Start drawing to a screen. `eye` is the left one by default. Must be called before any draw operation.
+
+`gfx.endFrame()`: End drawing to a screen. Must be called after your draw operations.
 
 `gfx.set3D(boolean:enable)`: Enable or disable the stereoscopic 3D on the top screen.
 
