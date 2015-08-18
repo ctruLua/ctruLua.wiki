@@ -16,7 +16,7 @@ Constant values
 Framebuffer selectors;
 * `gfx.GFX_TOP`: `0`, used to select the top screen framebuffer.
 * `gfx.GFX_BOTTOM`: `1`, used to select the bottom screen framebuffer.
-* `gfx.GFX_LEFT`: `0`, used to select the left framebuffer. (technically the same as the `gfx.GFX_TOP` framebuffer)
+* `gfx.GFX_LEFT`: `0`, used to select the left framebuffer.
 * `gfx.GFX_RIGHT`: `1`, used to select the right framebuffer.
 
 Framebuffer formats:
