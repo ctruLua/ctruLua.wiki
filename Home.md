@@ -16,6 +16,7 @@ Naming conventions for libraries:
 * ctr.mic
 * ctr.httpc
 * ctr.news
+* ctr.ptm
 * thread
 
 **TODO:**
