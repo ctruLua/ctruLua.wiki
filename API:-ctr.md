@@ -36,7 +36,7 @@ News
 
 `ctr.news.init()`: Initialize the news system.
 
-`ctr.news.notification(string:title, string:message, string:imagedata [, boolean:jpeg])`: Send a notification to the user via the notification system. It `jpeg` is `true`, `imagedata`  should be the content of a jpeg file; otherwise, it should be raw GPU image data. Please, don't spam it. That's bad. Really.
+`ctr.news.notification(string:title, string:message, string:imagedata [, boolean:jpeg])`: Send a notification to the user via the notification system. It `jpeg` is `true`, `imagedata`  should be the content of a jpeg file; otherwise, it should be raw GPU image data. Please, don't spam it. That's bad. Really. **don't use it, WIP**
 
 `ctr.news.shutdown()`: Disable the news system.
 
