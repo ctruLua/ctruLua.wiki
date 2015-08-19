@@ -90,4 +90,4 @@ Colors managing
 
 `gfx.circle(number:x, number:y, number:radius [, number:color])`: Draw a circle centered at `x,y` of radius `radius`, with the color `color`, or the default color if not specified.
 
-`gfx.text(number:x, number:y, string:text [, number:color] [, userdata:font])`: Draw the text `text` at `x,y`. If `color` or `font` are not precised, they are default values.
+`gfx.text(number:x, number:y, string:text [, number:size [, number:color]] [, userdata:font])`: Draw the text `text` at `x,y`. Size is the text size, or 9 by default. If `color` or `font` are not precised, they are default values.
