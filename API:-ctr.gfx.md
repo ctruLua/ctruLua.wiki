@@ -53,7 +53,7 @@ GPU/LCD managing
 
 `gfx.render()`: Display any drawn pixel.
 
-`number:fps gfx.getFPS()`: Get the current number of frame per second.
+`number:fps = gfx.getFPS()`: Get the current number of frame per second.
 
 Fonts managing
 --------------
