@@ -8,6 +8,8 @@ Main functions
 
 `number:version = ctr.getKernelVersion()`: Return the version of the kernel.
 
+`number:time = ctr.time()`: Return the number of milliseconds since 1st Jan 1900 00:00.
+
 GFX
 ---
 See [here](./API:-ctr.gfx).
@@ -149,16 +151,3 @@ HTTPC
 `context:close()`: Close the context.
 
 `ctr.httpc.shutdown()`: Disable the HTTPC module.
-
-Timers
-------
-
-`userdata:timer = ctr.timer()`: Return a timer object.
-
-`timer:start()`: Start the timer.
-
-`timer:stop()`: Stop the timer.
-
-`timer:reset()`: Reset the timer.
-
-`timer:getTime()`: Return the timer's time.
