@@ -46,7 +46,7 @@ User (NYI by ctrulib)
 HID
 ---
 
-`table:controls = ctr.hid.read()`: return a table containing HID states.
+`table:controls = ctr.hid.keys()`: return a table containing HID states.
 
 The table is organized as following:
 * `down`: down keys table.
