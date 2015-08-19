@@ -84,7 +84,7 @@ And the keys are: (all booleans)
 
 _Exemple_:
 ``` lua
-local keys = ctr.hid.read()
+local keys = ctr.hid.keys()
 if keys.down.a then
   printf("You pressed A")
 end
@@ -149,3 +149,16 @@ HTTPC
 `context:close()`: Close the context.
 
 `ctr.httpc.shutdown()`: Disable the HTTPC module.
+
+Timers
+------
+
+`userdata:timer = ctr.timer()`: Return a timer object.
+
+`timer:start()`: Start the timer.
+
+`timer:stop()`: Stop the timer.
+
+`timer:reset()`: Reset the timer.
+
+`timer:getTime()`: Return the timer's time.
