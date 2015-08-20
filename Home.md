@@ -5,6 +5,7 @@ Naming conventions for libraries:
 
 **DONE:**
 * ctr.hid
+* ctr.ptm
 * ctr.gfx.color
 
 **WIP:**
