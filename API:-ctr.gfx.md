@@ -105,10 +105,10 @@ Constants:
 * `gfx.texture.TYPE_JPEG`: `1`, used to load a JPEG texture.
 * `gfx.texture.TYPE_BMP`: `2`, used to load a BMP texture.
 
-* `userdata:texture = gfx.texture.load(string:path, number:place [, number:type])`: Load a texture from the file at `path` to `place` and return it. If `type` is specified, it will force the function to load a texture of this type (type detection is normally based on the file name).
+`userdata:texture = gfx.texture.load(string:path, number:place [, number:type])`: Load a texture from the file at `path` to `place` and return it. If `type` is specified, it will force the function to load a texture of this type (type detection is normally based on the file name).
 
-* `texture:draw(number:x, number:y)`: Draw the texture `texture` at `x,y`.
+`texture:draw(number:x, number:y)`: Draw the texture `texture` at `x,y`.
 
 //TODO: all the drawing functions//
 
-* `texture:unload()`: Unload the texture `texture`.
+`texture:unload()`: Unload the texture `texture`.
