@@ -1,9 +1,10 @@
 ``` lua
 local ctr = require("ctr")
 
-local keys = ctr.hid.read()
-while os.run() and not keys.held.start do
-  keys = ctr.hid.read()
+local keys = ctr.hid.keys()
+while ctr.run() and not keys.held.start do
+  hid.read()
+  keys = ctr.hid.keys()
   -- Add some code here.
   ctr.gfx.render()
 end
