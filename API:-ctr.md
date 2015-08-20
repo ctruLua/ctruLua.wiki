@@ -104,7 +104,7 @@ end
 
 `number:x, number:y, number:z = ctr.hid.gyro()`: return the rate of the gyroscope.
 
-`number:volume = ctr.hid.volume()`: return the sound volume.
+`number:volume = ctr.hid.volume()`: return the sound volume. (range: from `0` to `63`)
 
 IR (Infrared communication)
 ---------------------------
