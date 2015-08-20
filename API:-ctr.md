@@ -113,8 +113,7 @@ IR (Infrared communication)
 
 `ctr.ir.send(string:data [,boolean:wait])`: send `data` over the IR communication. If `wait` is true, wait until the data is sent.
 
-`string:data = ctr.ir.receive([boolean:wait])`: return the content of the IR buffer. If `wait` is 
-true, wait until some data is received.
+`string:data = ctr.ir.receive([number:size [, boolean:wait])`: return the content of the IR buffer. The default `size` is `2048`. If `wait` is true, wait until some data is received.
 
 `ctr.ir.setBitRate(number:bitrate)`: set the bitrate of the IR communication.
 
