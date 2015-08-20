@@ -93,3 +93,22 @@ Colors managing
 `gfx.circle(number:x, number:y, number:radius [, number:color])`: Draw a circle centered at `x,y` of radius `radius`, with the color `color`, or the default color if not specified.
 
 `gfx.text(number:x, number:y, string:text [, number:size [, number:color]] [, userdata:font])`: Draw the text `text` at `x,y`. Size is the text size, or 9 by default. If `color` or `font` are not precised, they are default values.
+
+Textures
+--------
+
+Constants:
+* `gfx.texture.PLACE_RAM`: `0`, used to load a texture in the RAM.
+* `gfx.texture.PLACE_VRAM`: `1`, used to load a texture in the VRAM.
+* `gfx.texture.PLACE_TEMP`: `2`, used to load a texture in a temporary memory pool. Never use that, the memory will be emptied after a `gfx.render()` call.
+* `gfx.texture.TYPE_PNG`: `0`, used to load a PNG texture.
+* `gfx.texture.TYPE_JPEG`: `1`, used to load a JPEG texture.
+* `gfx.texture.TYPE_BMP`: `2`, used to load a BMP texture.
+
+* `userdata:texture = gfx.texture.load(string:path, number:place [, number:type])`: Load a texture from the file at `path` to `place` and return it. If `type` is specified, it will force the function to load a texture of this type (type detection is normally based on the file name).
+
+* `texture:draw(number:x, number:y)`: Draw the texture `texture` at `x,y`.
+
+//TODO: all the drawing functions//
+
+* `texture:unload()`: Unload the texture `texture`.
