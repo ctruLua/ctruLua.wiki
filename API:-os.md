@@ -11,5 +11,3 @@ Main functions
 --------------
 
 ```os.exit([boolean:code [, boolean:close]])```: Terminate the program and return to the home menu. ```code``` and ```close``` are dummy arguments.
-
-`boolean:run = os.run()`: return whether or not the program should continue (`false` if it should exit).
