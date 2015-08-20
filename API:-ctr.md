@@ -8,6 +8,8 @@ Main functions
 
 `number:version = ctr.getKernelVersion()`: Return the version of the kernel.
 
+`boolean:run = ctr.run()`: Return whether or not the program should continue (`false` if it should exit).
+
 `number:time = ctr.time()`: Return the number of milliseconds since 1st Jan 1900 00:00.
 
 GFX
@@ -47,6 +49,8 @@ User (NYI by ctrulib)
 
 HID
 ---
+
+`ctr.hid.read()`: Read HID input. You need to call this each frame if you want to have the latest HID data.
 
 `table:controls = ctr.hid.keys()`: return a table containing HID states.
 
