@@ -106,6 +106,8 @@ end
 
 `number:volume = ctr.hid.volume()`: return the sound volume. (range: from `0` to `63`)
 
+`number:3d = ctr.hid.pos3d()`: return the position of the 3D slider. (range: `0` to `1`, it's a float)
+
 IR (Infrared communication)
 ---------------------------
 
