@@ -107,8 +107,10 @@ Constants:
 
 `userdata:texture = gfx.texture.load(string:path, number:place [, number:type])`: Load a texture from the file at `path` to `place` and return it. If `type` is specified, it will force the function to load a texture of this type (type detection is normally based on the file name).
 
-`texture:draw(number:x, number:y)`: Draw the texture `texture` at `x,y`.
+`texture:draw(number:x, number:y [, number:angle])`: Draw the texture `texture` at `x,y`, with angle `angle` (if specified).
 
-//TODO: all the drawing functions//
+`texture:scale(number:scaleX, number:scaleY)`: Re-scale the texture. Default is 1.0.
+
+`texture:drawPart(number:x, number:y, number:partX, number:partY, number:partWidth, number:partHeight [, number:angle])`: Draw the part starting at `(partX,partY)` with the size `(partWidth,partHeight)` of the texture `texture` at `x,y`, with angle `angle` (if specified).
 
 `texture:unload()`: Unload the texture `texture`.
