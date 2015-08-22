@@ -7,6 +7,8 @@ Naming conventions for libraries:
 * ctr.hid
 * ctr.ptm
 * ctr.gfx.color
+* ctr.gfx.texture
+* ctr.gfx.map
 
 **WIP:**
 * ctr.news
