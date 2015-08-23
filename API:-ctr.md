@@ -136,7 +136,7 @@ Microphone
 
 `ctr.mic.shutdown()`: disable the microphone.
 
-HTTPC
+HTTPC (Warning: doesn't work)
 -----
 
 `ctr.httpc.init()`: Initialize the HTTPC module.
