@@ -156,3 +156,18 @@ HTTPC (Warning: doesn't work)
 `context:close()`: Close the context.
 
 `ctr.httpc.shutdown()`: Disable the HTTPC module.
+
+QTM (Head tracking)
+-------------------
+
+`ctr.qtm.init()`: Initialize the QTM module. Will certainly be removed and executed on loading.
+
+`ctr.qtm.checkInitialized()`: Check if the QTM module is initialized, always return false on old 3ds.
+
+`qtminfos:info = ctr.qtm.getHeadtrackingInfo()`: Return an object containing the coordinates of the head. The object can be indexed with a number between 1 and 4 to get `x,y` coordinates (yes, return 2 values, not a table).
+
+`boolean:detected = qtminfos:checkHeadFullyDetected()`: Return whether or not the head is fully detected.
+
+`number:x, number:y = qtminfos:convertCoordToScreen(number:coordIndex, [number:width, number:height])`: return the position of the head relative to the screen. The screen size can be specified with `width` and `height` (default `400` and `320`, the top screen width with some extra height (2*40px)).
+
+`ctr.qtm.shutdown()`: Disable the QTM module. Will certainly be removed and executed on unloading.
