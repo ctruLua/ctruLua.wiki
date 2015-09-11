@@ -13,6 +13,7 @@ Naming conventions for libraries:
 **WIP:**
 * ctr.news
 * ctr.gfx
+* ctr.qtm
 
 **DOCUMENTED:**
 * ctr.hid
