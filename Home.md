@@ -5,27 +5,3 @@ Naming conventions for libraries:
 
 Note: This wiki should not be updated, as we now have a generated documentation on each build.
 Check the releases tags and the commits to see what's done and what's not.
-
-**DONE:**
-* ctr.hid
-* ctr.ptm
-* ctr.gfx.color
-* ctr.gfx.texture
-* ctr.gfx.map
-
-**WIP:**
-* ctr.news
-* ctr.gfx
-* ctr.qtm
-
-**DOCUMENTED:**
-* ctr.hid
-* ctr.ir
-* ctr.mic
-* ctr.httpc
-* ctr.news
-* ctr.ptm
-* thread
-
-**TODO:**
-* a lot of things
