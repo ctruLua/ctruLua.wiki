@@ -3,7 +3,7 @@ local ctr = require("ctr")
 
 local keys = ctr.hid.keys()
 while ctr.run() and not keys.held.start do
-  hid.read()
+  ctr.hid.read()
   keys = ctr.hid.keys()
   -- Add some code here.
   ctr.gfx.render()
