@@ -1,13 +1,6 @@
 CTR API
 -------
 
-Main functions
---------------
-
-`number:version = ctr.getFirmVersion()`: Return the version of the firmware.
-
-`number:version = ctr.getKernelVersion()`: Return the version of the kernel.
-
 HID
 ---
 
